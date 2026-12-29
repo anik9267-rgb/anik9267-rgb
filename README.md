@@ -1,7 +1,9 @@
 <!-- Animated waving header -->
 <img width="100%" alt="Anik Mondal" src="https://capsule-render.vercel.app/api?type=waving&color=0:636175,50:7C779B,100:737286&height=220&section=header&text=Anik%20Mondal&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=B.Tech%20CSE%20(AI/ML)%20%7C%20Developer%20%7C%20Learning%20through%20projects&descSize=18&descAlignY=58&animation=fadeIn" />
+
 <div align="center">
-<!-- Typing animation -->
+
+  <!-- Typing animation -->
 <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=24&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Exploring+Code+%26+Mathematics;Building+for+the+Web;Computational+Problem+Solving" />
 
 <br/>
