@@ -4,7 +4,7 @@
 <div align="center">
 
 <!-- Typing animation -->
-<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Exploring+Code+%26+Mathematics+%F0%9F%A4%96;Building+for+the+Web+%F0%9F%8C%90;Computational+Problem+Solving+%F0%9F%A7%AE" />
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Exploring+Code+%26+Mathematics;Building+for+the+Web;Computational+Problem+Solving" />
 
 <br/>
 
