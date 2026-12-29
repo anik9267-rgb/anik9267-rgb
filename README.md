@@ -3,30 +3,29 @@
 
 <div align="center">
 
-  <!-- Typing animation -->
+<!-- Typing animation -->
 <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=24&duration=3000&pause=900&color=A9A9A9&center=true&vCenter=true&width=600&lines=Exploring+Code+%26+Mathematics;Building+for+the+Web;Computational+Problem+Solving" />
 
 <br/>
 
 <!-- Badges -->
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=anik9267-rgb&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" />
-<img alt="Kshitij IIT Kharagpur" src="https://img.shields.io/badge/KSHITIJ_IIT_KGP-CAMPUS_AMBASSADOR-4f46e5?style=for-the-badge&labelColor=555555" />
-<img alt="Status" src="https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-6d28d9?style=for-the-badge&labelColor=555555" />
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=anik9267-rgb&label=PROFILE+VIEWS&color=4b5563&style=for-the-badge" />
+<img alt="Kshitij IIT Kharagpur" src="https://img.shields.io/badge/KSHITIJ_IIT_KGP-CAMPUS_AMBASSADOR-4b5563?style=for-the-badge&labelColor=555555" />
+<img alt="Status" src="https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-4b5563?style=for-the-badge&labelColor=555555" />
 
 </div>
 
+## About Me
 
-##  About Me
+- Student at Brainware University
+- Programmer and web developer
+- Computational mathematics learner
+- Campus Ambassador for Kshitij, IIT Kharagpur
 
--  Student at Brainware University
--  Programmer and web developer
--  Computational mathematics learner
--  Campus Ambassador for Kshitij, IIT Kharagpur
-
-<img width="100%" alt="I'm Learning" src="https://capsule-render.vercel.app/api?type=waving&color=0:374151,50:4b5563,100:6b7280&height=170&section=header&text=I%27m%20Learning&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
+<img width="100%" alt="What I'm Learning" src="https://capsule-render.vercel.app/api?type=waving&color=0:374151,50:4b5563,100:6b7280&height=170&section=header&text=What%20I%27m%20Learning&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
 
 <div align="center">
-  <img alt="Learning topics" src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=22&duration=2500&pause=800&color=6B7280&center=true&vCenter=true&width=600&lines=Python+for+AI+%26+ML;C+Programming;HTML%2C+CSS+%26+JavaScript;Git+%26+GitHub;Automation+%26+AI+Agents;Databases+%26+App+Development" />
+<img alt="Learning topics" src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=22&duration=2500&pause=800&color=6B7280&center=true&vCenter=true&width=600&lines=Python+for+AI+%26+ML;C+Programming;HTML%2C+CSS+%26+JavaScript;Git+%26+GitHub;Automation+%26+AI+Agents;Databases+%26+App+Development" />
 </div>
 
 <table align="center">
@@ -63,7 +62,7 @@
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=githubactions" height="55" alt="Automation" /><br/>
-     <kbd><b>AUTOMATION</b></kbd><br/>
+      <kbd><b>AUTOMATION</b></kbd><br/>
       <sub><b>Automation &amp; AI Agents</b></sub>
     </td>
   </tr>
@@ -84,19 +83,13 @@
   </tr>
 </table>
 
-##  Tech Stack
+## GitHub Activity
 
 <div align="center">
-<img alt="Tech stack" src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" />
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=anik9267-rgb&theme=transparent&hide_border=true" />
 </div>
 
-##  GitHub Activity
-
-<div align="center">
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=anik9267-rgb&theme=tokyonight&hide_border=true" />
-</div>
-
-##  Connect
+## Connect
 
 <div align="center">
 
