@@ -43,7 +43,7 @@
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML, CSS, JavaScript" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=WEB+TRIO&font=roboto" alt="Web Trio" /><br/>
+      <kbd><b>C PROGRAMMING</b></kbd><br/>
       <sub><b>HTML, CSS &amp; JavaScript</b></sub>
     </td>
   </tr>
