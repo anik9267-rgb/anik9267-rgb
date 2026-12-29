@@ -17,10 +17,10 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 - 💻 Programmer and web developer
-- 🧮 Computational mathematician
+- 📊 Computational mathematician
 - 🎓 Campus Ambassador for Kshitij, IIT Kharagpur
 
 ## 🛠️ Tech Stack
