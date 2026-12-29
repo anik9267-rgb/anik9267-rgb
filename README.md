@@ -21,7 +21,7 @@
 -  Computational mathematics learner
 -  Campus Ambassador for Kshitij, IIT Kharagpur
 
-<img width="100%" alt="I'm Learning" src="https://capsule-render.vercel.app/api?type=soft&color=0:374151,50:4b5563,100:6b7280&height=90&text=What%20I%27m%20Learning&fontSize=34&fontColor=ffffff&animation=twinkling" />
+<img width="100%" alt="I'm Learning" src="https://capsule-render.vercel.app/api?type=soft&color=0:374151,50:4b5563,100:6b7280&height=90&text=I%27m%20Learning&fontSize=34&fontColor=ffffff&animation=twinkling" />
 
 <table align="center">
   <tr>
