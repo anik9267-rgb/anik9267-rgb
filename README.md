@@ -38,12 +38,12 @@
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=C+PROGRAMMING&font=roboto" alt="C Programming" /><br/>
+      <kbd><b>C PROGRAMMING</b></kbd><br/>
       <sub><b>Fundamentals &amp; logic</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML, CSS, JavaScript" /><br/>
-      <kbd><b>C PROGRAMMING</b></kbd><br/>
+      <kbd><b>WEB TRIO</b></kbd><br/>
       <sub><b>HTML, CSS &amp; JavaScript</b></sub>
     </td>
   </tr>
@@ -53,17 +53,17 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=tensorflow" height="55" alt="AI and ML" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=AI+%26+ML&font=roboto" alt="AI and ML" /><br/>
+      <kbd><b>AI &amp; ML</b></kbd><br/>
       <sub><b>Models &amp; intelligent systems</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=git,github" height="55" alt="Git and GitHub" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=GIT+%26+GITHUB&font=roboto" alt="Git and GitHub" /><br/>
+      <kbd><b>GIT &amp; GITHUB</b></kbd><br/>
       <sub><b>Version control &amp; collaboration</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=githubactions" height="55" alt="Automation" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=AUTOMATION&font=roboto" alt="Automation" /><br/>
+     <kbd><b>AUTOMATION</b></kbd><br/>
       <sub><b>Automation &amp; AI Agents</b></sub>
     </td>
   </tr>
@@ -73,12 +73,12 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="Databases" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=DATABASES&font=roboto" alt="Databases" /><br/>
+      <kbd><b>DATABASES</b></kbd><br/>
       <sub><b>Storing &amp; querying data</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=androidstudio" height="55" alt="App Development" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=APP+DEVELOPMENT&font=roboto" alt="App Development" /><br/>
+      <kbd><b>APP DEVELOPMENT</b></kbd><br/>
       <sub><b>Building real applications</b></sub>
     </td>
   </tr>
