@@ -1,5 +1,5 @@
 <!-- Animated waving header -->
-<img width="100%" alt="Anik Mondal" src="https://capsule-render.vercel.app/api?type=waving&color=0:636175,50:7C779B,100:737286&height=220&section=header&text=Anik%20Mondal&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Programmer%20%7C%20Web%20Developer%20%7C%20Computational%20Mathematician&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" alt="Anik Mondal" src="https://capsule-render.vercel.app/api?type=waving&color=0:636175,50:7C779B,100:737286&height=220&section=header&text=Anik%20Mondal&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=B.Tech%20CSE%20(AI/ML)%20%7C%20Web%20Developer%20%7C%20Computational%20Mathematician&descSize=18&descAlignY=58&animation=fadeIn" />
 
 <div align="center">
 
