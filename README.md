@@ -20,22 +20,22 @@
 ##  About Me
 
 - 💻 Programmer and web developer
-- 📊 Computational mathematician
+- 📊 Computational mathematics learner
 - 🎓 Campus Ambassador for Kshitij, IIT Kharagpur
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 <img alt="Tech stack" src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" />
 </div>
 
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
 <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=anik9267-rgb&theme=tokyonight&hide_border=true" />
 </div>
 
-## 📫 Connect
+##  Connect
 
 <div align="center">
 
