@@ -19,10 +19,10 @@
 
 ##  About Me
 
-- 🎓 Student at Brainware University
-- 💻 Programmer and web developer
-- 📊 Computational mathematics learner
-- 🎓 Campus Ambassador for Kshitij, IIT Kharagpur
+-  Student at Brainware University
+-  Programmer and web developer
+-  Computational mathematics learner
+-  Campus Ambassador for Kshitij, IIT Kharagpur
 
 ##  Tech Stack
 
