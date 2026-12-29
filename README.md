@@ -33,7 +33,7 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" /><br/>
-      <img src="https://placehold.co/180x32/e5e7eb/000000?text=PYTHON&font=roboto" alt="Python" /><br/>
+      <kbd><b>PYTHON</b></kbd><br/>
       <sub><b>Core language for AI/ML</b></sub>
     </td>
     <td align="center" width="260">
