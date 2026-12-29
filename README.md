@@ -11,7 +11,7 @@
 <!-- Badges -->
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=anik9267-rgb&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" />
 <img alt="Kshitij IIT Kharagpur" src="https://img.shields.io/badge/KSHITIJ_IIT_KGP-CAMPUS_AMBASSADOR-4f46e5?style=for-the-badge&labelColor=555555" />
-<img alt="Status" src="https://img.shields.io/STATUS-LEARNING_%26_BUILDING" />
+<img alt="Status" src="https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-6d28d9?style=for-the-badge&labelColor=555555" />
 
 </div>
 
