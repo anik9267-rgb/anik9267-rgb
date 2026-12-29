@@ -33,17 +33,17 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" /><br/>
-      <img src="https://img.shields.io/badge/PYTHON-374151?style=for-the-badge" alt="Python" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=PYTHON&font=roboto" alt="Python" /><br/>
       <sub><b>Core language for AI/ML</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" /><br/>
-      <img src="https://img.shields.io/badge/C_PROGRAMMING-4b5563?style=for-the-badge" alt="C Programming" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=C+PROGRAMMING&font=roboto" alt="C Programming" /><br/>
       <sub><b>Fundamentals &amp; logic</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML, CSS, JavaScript" /><br/>
-      <img src="https://img.shields.io/badge/WEB_TRIO-6b7280?style=for-the-badge" alt="Web Trio" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=WEB+TRIO&font=roboto" alt="Web Trio" /><br/>
       <sub><b>HTML, CSS &amp; JavaScript</b></sub>
     </td>
   </tr>
@@ -53,17 +53,17 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=tensorflow" height="55" alt="AI and ML" /><br/>
-      <img src="https://img.shields.io/badge/AI_%26_ML-6b7280?style=for-the-badge" alt="AI and ML" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=AI+%26+ML&font=roboto" alt="AI and ML" /><br/>
       <sub><b>Models &amp; intelligent systems</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=git,github" height="55" alt="Git and GitHub" /><br/>
-      <img src="https://img.shields.io/badge/GIT_%26_GITHUB-374151?style=for-the-badge" alt="Git and GitHub" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=GIT+%26+GITHUB&font=roboto" alt="Git and GitHub" /><br/>
       <sub><b>Version control &amp; collaboration</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=githubactions" height="55" alt="Automation" /><br/>
-      <img src="https://img.shields.io/badge/AUTOMATION-4b5563?style=for-the-badge" alt="Automation" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=AUTOMATION&font=roboto" alt="Automation" /><br/>
       <sub><b>Automation &amp; AI Agents</b></sub>
     </td>
   </tr>
@@ -73,12 +73,12 @@
   <tr>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="Databases" /><br/>
-      <img src="https://img.shields.io/badge/DATABASES-4b5563?style=for-the-badge" alt="Databases" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=DATABASES&font=roboto" alt="Databases" /><br/>
       <sub><b>Storing &amp; querying data</b></sub>
     </td>
     <td align="center" width="260">
       <img src="https://skillicons.dev/icons?i=androidstudio" height="55" alt="App Development" /><br/>
-      <img src="https://img.shields.io/badge/APP_DEVELOPMENT-6b7280?style=for-the-badge" alt="App Development" /><br/>
+      <img src="https://placehold.co/180x32/e5e7eb/000000?text=APP+DEVELOPMENT&font=roboto" alt="App Development" /><br/>
       <sub><b>Building real applications</b></sub>
     </td>
   </tr>
