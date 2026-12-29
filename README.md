@@ -32,39 +32,19 @@
 <table align="center">
   <tr>
     <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" /><br/>
-      <kbd><b>PYTHON</b></kbd><br/>
-      <sub><b>Core language for AI/ML</b></sub>
+      <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" />
+      <h2>PYTHON</h2>
+      <b>Core language for AI/ML</b>
     </td>
     <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" /><br/>
-      <kbd><b>C PROGRAMMING</b></kbd><br/>
-      <sub><b>Fundamentals &amp; logic</b></sub>
+      <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" />
+      <h2>C PROGRAMMING</h2>
+      <b>Fundamentals &amp; logic</b>
     </td>
     <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML, CSS, JavaScript" /><br/>
-      <kbd><b>WEB TRIO</b></kbd><br/>
-      <sub><b>HTML, CSS &amp; JavaScript</b></sub>
-    </td>
-  </tr>
-</table>
-
-<table align="center">
-  <tr>
-    <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=tensorflow" height="55" alt="AI and ML" /><br/>
-      <kbd><b>AI &amp; ML</b></kbd><br/>
-      <sub><b>Models &amp; intelligent systems</b></sub>
-    </td>
-    <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=git,github" height="55" alt="Git and GitHub" /><br/>
-      <kbd><b>GIT &amp; GITHUB</b></kbd><br/>
-      <sub><b>Version control &amp; collaboration</b></sub>
-    </td>
-    <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=githubactions" height="55" alt="Automation" /><br/>
-     <kbd><b>AUTOMATION</b></kbd><br/>
-      <sub><b>Automation &amp; AI Agents</b></sub>
+      <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML, CSS, JavaScript" />
+      <h2>WEB TRIO</h2>
+      <b>HTML, CSS &amp; JavaScript</b>
     </td>
   </tr>
 </table>
@@ -72,14 +52,34 @@
 <table align="center">
   <tr>
     <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="Databases" /><br/>
-      <kbd><b>DATABASES</b></kbd><br/>
-      <sub><b>Storing &amp; querying data</b></sub>
+      <img src="https://skillicons.dev/icons?i=tensorflow" height="55" alt="AI and ML" />
+      <h2>AI &amp; ML</h2>
+      <b>Models &amp; intelligent systems</b>
     </td>
     <td align="center" width="260">
-      <img src="https://skillicons.dev/icons?i=androidstudio" height="55" alt="App Development" /><br/>
-      <kbd><b>APP DEVELOPMENT</b></kbd><br/>
-      <sub><b>Building real applications</b></sub>
+      <img src="https://skillicons.dev/icons?i=git,github" height="55" alt="Git and GitHub" />
+      <h2>GIT &amp; GITHUB</h2>
+      <b>Version control &amp; collaboration</b>
+    </td>
+    <td align="center" width="260">
+      <img src="https://skillicons.dev/icons?i=githubactions" height="55" alt="Automation" />
+      <h2>AUTOMATION</h2>
+      <b>Automation &amp; AI Agents</b>
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center" width="260">
+      <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="Databases" />
+      <h2>DATABASES</h2>
+      <b>Storing &amp; querying data</b>
+    </td>
+    <td align="center" width="260">
+      <img src="https://skillicons.dev/icons?i=androidstudio" height="55" alt="App Development" />
+      <h2>APP DEVELOPMENT</h2>
+      <b>Building real applications</b>
     </td>
   </tr>
 </table>
